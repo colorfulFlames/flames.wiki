@@ -1,1 +1,0 @@
-![Flames Logo](https://severalcircles.com/flames/assets/flamesbanner2.png)
